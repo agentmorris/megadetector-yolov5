@@ -10,6 +10,7 @@ Packaging:
 
 - Removed the requirements for `fire`, `ipython`, `psutil`, `seaborn`, `tensorboard`, and `thop`.
 - Removed the `yolov5` command-line tool, and `yolov5/__main__.py`.
+- The version number is now specified in `pyproject.toml`; removed `yolov5/version.py`.
 
 Code:
 

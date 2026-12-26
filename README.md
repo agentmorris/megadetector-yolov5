@@ -31,7 +31,7 @@ python -m build
 twine check dist/*
 ```
 
-Always publish the wheel as well as the source archive, so users don't have to build anything. The version number is in `yolov5/version.py`.
+Always publish the wheel as well as the source archive, so users don't have to build anything. The version number is in `pyproject.toml`.
 
 ## License
 

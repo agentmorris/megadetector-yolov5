@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "megadetector-yolov5"
-dynamic = ["version"]
+version = "0.1.3"
 description = "A frozen snapshot of YOLOv5 (forked from ultralytics-yolov5 0.1.1)"
 readme = "README.md"
 requires-python = ">=3.9"
@@ -44,9 +44,6 @@ dependencies = [
 "Homepage" = "https://github.com/agentmorris/megadetector-yolov5"
 "Bug Reports" = "https://github.com/agentmorris/megadetector-yolov5/issues"
 "Upstream package" = "https://pypi.org/project/ultralytics-yolov5/"
-
-[tool.setuptools.dynamic]
-version = {attr = "yolov5.version.VERSION"}
 
 [tool.setuptools.packages.find]
 include = ["yolov5*"]
